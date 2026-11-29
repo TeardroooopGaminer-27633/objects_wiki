@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Locations Icon">
+  <defs>
+    <linearGradient id="locFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfe8ff" />
+      <stop offset="100%" stop-color="#8ec5fc" />
+    </linearGradient>
+  </defs>
+
+  
+  <circle cx="48" cy="48" r="40" fill="#eef6ff" stroke="#b6d7f7" stroke-width="2" />
+
+  
+  <ellipse cx="48" cy="73" rx="22" ry="4.5" fill="#b6d7f7" opacity="0.7" />
+
+  
+  <path d="M48,18 C34.7,18 24,28.5 24,41.5 C24,57.8 48,74 48,74 C48,74 72,57.8 72,41.5 C72,28.5 61.3,18 48,18 Z" fill="url(#locFill)" stroke="#2b5b84" stroke-width="3.5" stroke-linejoin="round" />
+
+  
+  <circle cx="48" cy="41" r="9.5" fill="#ffffff" stroke="#2b5b84" stroke-width="3.2" />
+  <circle cx="48" cy="41" r="3.5" fill="#2b5b84" />
+</svg>
