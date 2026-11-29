@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crew — Objects Wiki</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <div class="wiki-page">
+    <aside class="sidebar" aria-label="Sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html">
+          <img src="logo.svg" alt="Objects Wiki Logo" />
+        </a>
+        <div class="sidebar-title">Objects Wiki</div>
+        <div class="sidebar-sub">Placeholder Subtext</div>
+      </div>
+
+      <div class="nav-block">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Main page</a></li>
+          <li><a href="season.html">Seasons</a></li>
+          <li><a href="locations.html">Locations</a></li>
+          <li><a href="arch.html">Achievements</a></li>
+          <li><a href="crew.html">Crew</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-block">
+        <h3>Tools</h3>
+        <ul>
+          <li><a href="#t1">Placeholder tool 1</a></li>
+          <li><a href="#t2">Placeholder tool 2</a></li>
+          <li><a href="#t3">Placeholder tool 3</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="content-wrap">
+      <div class="user-bar">
+        <span>Placeholder status</span>
+        <span>•</span>
+        <a href="#u1">Placeholder 1</a>
+        <span>•</span>
+        <a href="#u2">Placeholder 2</a>
+      </div>
+
+      <div class="page-toolbar">
+        <div class="tabs-left">
+          <a class="tab active" href="crew.html">Page</a>
+          <a class="tab" href="#discussion">Discussion</a>
+        </div>
+
+        <div class="tabs-right">
+          <a class="tab active" href="crew.html">Read</a>
+          <a class="tab" href="#source">View source</a>
+          <a class="tab" href="#history">View history</a>
+
+          <form class="search-box" onsubmit="return false;">
+            <input id="crewSearch" type="search" placeholder="Search Crew" aria-label="Search Crew" />
+            <button type="submit" aria-label="Search">🔍</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="breadcrumb">&lt; <a href="index.html">Main Page</a></div>
+
+      <div class="page-header">
+        <img src="crew_icon.svg" alt="Crew Icon" />
+        <h1>Crew</h1>
+      </div>
+
+      <p>
+        Placeholder overview for creators, animators, voice actors, and contributors behind <em>Objects</em>.
+      </p>
+
+      <nav class="toc-box" aria-label="Contents">
+        <strong>Contents</strong>
+        <ol>
+          <li><a href="#crew-member-1">Placeholder Crew Member 1</a></li>
+          <li><a href="#crew-member-2">Placeholder Crew Member 2</a></li>
+        </ol>
+      </nav>
+
+      <!-- Placeholder Crew Member 1 -->
+      <section class="season-section" id="crew-member-1">
+        <h2>Placeholder Crew Member 1</h2>
+        <div class="season-layout">
+          <div class="season-body">
+            <p>
+              <strong>Placeholder Crew Member 1</strong> is a placeholder bio section for roles, contributions, and background notes.
+            </p>
+            <p>
+              Placeholder additional notes about episodes worked on, tools used, or trivia.
+            </p>
+          </div>
+
+          <aside class="infobox" aria-label="Placeholder Crew Member 1 Infobox">
+            <div class="infobox-title">Placeholder Crew Member 1</div>
+            <div class="infobox-icon">
+              <img src="crew_icon.svg" alt="Placeholder Crew Member 1 Icon" />
+            </div>
+            <table>
+              <tr>
+                <th>Role</th>
+                <td>Placeholder role</td>
+              </tr>
+              <tr>
+                <th>Credits</th>
+                <td>Placeholder credits</td>
+              </tr>
+              <tr>
+                <th>Status</th>
+                <td>Placeholder status</td>
+              </tr>
+            </table>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Placeholder Crew Member 2 -->
+      <section class="season-section" id="crew-member-2">
+        <h2>Placeholder Crew Member 2</h2>
+        <div class="season-layout">
+          <div class="season-body">
+            <p>
+              <strong>Placeholder Crew Member 2</strong> is a placeholder bio section for additional crew details.
+            </p>
+            <p>
+              Placeholder additional notes about contributions or appearances.
+            </p>
+          </div>
+
+          <aside class="infobox" aria-label="Placeholder Crew Member 2 Infobox">
+            <div class="infobox-title">Placeholder Crew Member 2</div>
+            <div class="infobox-icon">
+              <img src="crew_icon.svg" alt="Placeholder Crew Member 2 Icon" />
+            </div>
+            <table>
+              <tr>
+                <th>Role</th>
+                <td>Placeholder role</td>
+              </tr>
+              <tr>
+                <th>Credits</th>
+                <td>Placeholder credits</td>
+              </tr>
+              <tr>
+                <th>Status</th>
+                <td>Placeholder status</td>
+              </tr>
+            </table>
+          </aside>
+        </div>
+      </section>
+
+      <footer class="wiki-footer">
+        Objects Wiki • Crew page • Ad-free placeholder layout
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById("crewSearch");
+    const sections = Array.from(document.querySelectorAll(".season-section"));
+
+    searchInput.addEventListener("input", () => {
+      const q = searchInput.value.trim().toLowerCase();
+      sections.forEach((sec) => {
+        sec.style.display = !q || sec.textContent.toLowerCase().includes(q) ? "" : "none";
+      });
+    });
+  </script>
+</body>
+</html>
