@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img" aria-label="Boxtown Map with 19 Named States and Capital Townia">
+  
+  <rect x="0" y="0" width="480" height="340" fill="#dcebf7" stroke="#102a43" stroke-width="2.5" />
+
+  
+  <polygon points="14,14 128,14 122,82 14,76" fill="#a8d08d" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="128,14 244,14 238,84 122,82" fill="#b6d7a8" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="244,14 358,14 362,82 238,84" fill="#f9cb9c" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="358,14 466,14 466,78 362,82" fill="#fce5cd" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+
+  
+  <polygon points="14,76 122,82 112,152 14,148" fill="#9fc5e8" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="122,82 238,84 192,136 112,152" fill="#c9daf8" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="238,84 362,82 368,150 288,136" fill="#ffe599" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="362,82 466,78 466,152 368,150" fill="#f4cccc" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+
+  
+  <polygon points="192,136 238,84 288,136 288,202 238,242 192,202" fill="#f7e396" stroke="#102a43" stroke-width="2.6" stroke-linejoin="round" />
+
+  
+  <polygon points="14,148 112,152 124,218 14,216" fill="#b4a7d6" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="112,152 192,136 192,202 124,218" fill="#d9d2e9" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="288,136 368,150 356,218 288,202" fill="#d0e0e3" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="368,150 466,152 466,218 356,218" fill="#ead1dc" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+
+  
+  <polygon points="14,216 124,218 144,274 14,274" fill="#9fc5e8" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="124,218 192,202 238,242 288,202 356,218 336,274 144,274" fill="#b6d7a8" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="356,218 466,218 466,274 336,274" fill="#f9cb9c" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+
+  
+  <polygon points="14,274 144,274 130,324 14,324" fill="#ffe599" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="144,274 238,274 238,324 130,324" fill="#c9daf8" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="238,274 336,274 350,324 238,324" fill="#b4a7d6" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="336,274 466,274 466,324 350,324" fill="#a8d08d" stroke="#1b4d89" stroke-width="1.8" stroke-linejoin="round" />
+
+  
+  <polygon points="240,142 242.6,147.4 248.5,148.2 244.2,152.3 245.3,158.2 240,155.4 234.7,158.2 235.8,152.3 231.5,148.2 237.4,147.4" fill="#d9a441" stroke="#102a43" stroke-width="1.2" />
+
+  
+  <text x="240" y="173" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#102a43" text-anchor="middle">Townia</text>
+  <text x="240" y="186" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#1b4d89" text-anchor="middle">(CAPITAL)</text>
+
+  
+  <g font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#102a43" text-anchor="middle">
+    <text x="70" y="48">Cardboardia</text>
+    <text x="184" y="48">Cratevale</text>
+    <text x="300" y="48">Boxford</text>
+    <text x="412" y="48">Cartonridge</text>
+    <text x="64" y="116">Foldingham</text>
+    <text x="164" y="114">Flapton</text>
+    <text x="318" y="114">Tapewood</text>
+    <text x="414" y="116">Corrugatia</text>
+    <text x="66" y="186">Parcelia</text>
+    <text x="154" y="178">Stackshire</text>
+    <text x="326" y="178">Rivetbrook</text>
+    <text x="414" y="186">Palletsburg</text>
+    <text x="76" y="250">Lidmarsh</text>
+    <text x="240" y="262">Packlands</text>
+    <text x="402" y="250">Shippington</text>
+    <text x="76" y="304">Cornerstone</text>
+    <text x="188" y="304">Seamfield</text>
+    <text x="292" y="304">Dustbinia</text>
+    <text x="402" y="304">Scrapvale</text>
+  </g>
+
+  
+  <g transform="translate(432, 20)">
+    <rect x="0" y="0" width="24" height="16" fill="#1b4d89" stroke="#102a43" stroke-width="1" />
+    <rect x="0" y="0" width="24" height="2.6" fill="#d9a441" />
+    <rect x="0" y="13.4" width="24" height="2.6" fill="#d9a441" />
+    <polygon points="12,3.5 17,6.7 12,10 7,6.7" fill="#f7e396" stroke="#102a43" stroke-width="0.6" />
+    <polygon points="7,6.7 12,10 12,14 7,10.7" fill="#e5b95c" stroke="#102a43" stroke-width="0.6" />
+    <polygon points="17,6.7 12,10 12,14 17,10.7" fill="#c99335" stroke="#102a43" stroke-width="0.6" />
+  </g>
+</svg>
